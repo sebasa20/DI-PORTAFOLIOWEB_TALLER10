@@ -1,0 +1,20 @@
+
+
+footer{
+    background-color:#145449;
+
+
+}
+
+.footer__title{
+    text-align: center;
+    font-size: 1.5rem;
+
+}
+.footer__description{
+    text-align: center;
+
+}
+footer .btn{
+    background-color: #58CD5C;
+}
